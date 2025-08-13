@@ -13,7 +13,7 @@ const chatHistory = [];
 let typingInterval , controller;
 
 // API Setup
-const API_KEY = 'AIzaSyB7lKEVSyBGeZ7ROUH9wxj9MpjuUAS7K9s';
+const API_KEY = '';
 // Insert your own key :)
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
 
