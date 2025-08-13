@@ -19,6 +19,17 @@
     --scrollbar-color: #626a7f;
 }
 
+body.light-theme{
+    /* Light theme */
+    --text-color: #090c13;
+    --subheading-color: #7b8cae;
+    --placeholder-color: #606982;
+    --primary-color: #f3f7ff;
+    --secondary-color: #dce6f9;
+    --secondary-hover-color: #d2ddf2;
+    --scrollbar-color: #a2aac2;
+}
+
 body{
     background: var(--primary-color);
     color: var(--text-color);
@@ -68,8 +79,8 @@ body{
     scrollbar-width: none;
 }
 
-.container :is(.app-header, .suggestions){
-    display: none;
+body.chats-active .container :where(.app-header, .suggestions){
+    display: none; 
 }
 
 .suggestions .suggestions-item{
@@ -310,8 +321,17 @@ body{
     color: var(--placeholder-color);
 }
 
-.prompt-form #cancel-file-btn{
+.prompt-form :is(#cancel-file-btn , #stop-response-btn:hover){
     color: #d62939;
+}
+
+.prompt-form #stop-response-btn,
+body.bot-responding .prompt-form .file-upload-wrapper{
+    display: none;
+}
+
+body.bot-responding .prompt-form #stop-response-btn{
+    display: block;
 }
 
 .prompt-form .file-icon{
